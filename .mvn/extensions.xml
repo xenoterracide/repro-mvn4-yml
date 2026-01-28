@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+SPDX-FileCopyrightText: Copyright © 2026 Caleb Cushing
+
+SPDX-License-Identifier: CC0-1.0
+-->
+<!-- .mvn/extension.xml -->
+<extensions>
+  <extension>
+    <groupId>eu.maveniverse.maven.mason</groupId>
+    <artifactId>mason</artifactId>
+    <version>0.2.2</version>
+  </extension>
+</extensions>
